@@ -1,0 +1,363 @@
+{
+  "header": {
+    "login_btn": "Login / Signup",
+    "nav_links": {
+      "home": "Home",
+      "about": {
+        "root": "About Us",
+        "about_darpan": "About Darpan"
+      },
+      "npo_directory": "NPO Directory",
+      "grant": "Grant-in-aid Portals",
+      "blacklist": "Blacklisted NPOs",
+      "resources": {
+        "root": "Resources",
+        "circulars": "Circulars",
+        "faq": "FAQ's",
+        "guidelines": "Guidelines"
+      },
+      "contact": "Contact Us"
+    },
+    "hindi_option": "हिन्दी",
+    "screen_reader": "Screen Reader Access",
+    "skip": "Skip to Main Content",
+    "logout_btn": "Logout"
+  },
+  "home": {
+    "hero": "A Digital Platform To Obtain DARPAN Unique ID",
+    "button": "Get Started",
+    "marquee": "*NITI Aayog does not issue any Physical Darpan certificate, it only provides Darpan registration ID to NPOs on the basis of self-declared affidavit.",
+    "view_toggle": {
+      "map": "Show Map",
+      "table": "Show Table",
+      "state": "State Name",
+      "district": "District Name"
+    },
+    "status": "Status of NPOs",
+    "select_state": "Select a State",
+    "total_darpan_id": "Total Darpan ID",
+    "active_darpan_id": "Active Darpan ID",
+    "blacklisted_darpan_id": "Blacklisted Darpan ID",
+    "table": {
+      "summary": "NPOs Type Summary",
+      "trust": "Trust",
+      "society": "Society",
+      "s_8company": "Section 8 Company"
+    },
+    "how": "How to Register for DARPAN Unique ID",
+    "create": "Create an Account",
+    "cr_string": "Fill in organizational details",
+    "upload": "Upload Documents",
+    "up_string": "Submit necessary documents",
+    "review": "Review and Submit",
+    "re_string": "Complete registration",
+    "recieve": "Receive Unique ID",
+    "rec_string": "Start applying for grants and exemptions",
+    "online": "Online Grant Application Links for Ministries and Departments",
+    "on_down": "Access official portals for submitting online grant applications to various government Ministries and Departments",
+    "map": {
+      "states": "Indian States"
+    },
+    "advisory-content": {
+      "advisor": "Important Advisory",
+      "advisory": "<p>It is hereby brought to the notice of all NPOs that <strong>use of the NITI Aayog name/logo or the National Emblem, in any manner, is strictly prohibited.</strong><p><p>The Darpan ID generated upon registration on the Darpan Portal does not confer any right, endorsement, affiliation, or recognition by NITI Aayog or to use the NITI Aayog name/logo or the National Emblem, in any form or manner.</p><p> All concerned NPOs are requested to take note of the above and ensure due compliance. In case of any inadvertent or existing use, the same may be discontinued immediately.</p> <p>Any unauthorised use shall attract suitable administrative and legal action, including blacklisting of Darpan ID, as per applicable laws.</p> <p> All concerned are advised to immediately <strong>refrain from use of NITI Aayog logo, endorsement, affiliation, or recognition by NITI Aayog,</strong> failing which Darpan ID shall be cancelled.</p>"
+    },
+    "gallery": "Gallery"
+  },
+  "grants": {
+    "heading": "Apply Online for Schemes",
+    "breadcrumb": {
+      "home": "Home",
+      "apply_online": "Apply Online for Schemes"
+    },
+    "load_more": "Load More",
+    "link": "This link will take you to ",
+    "1": "Department Of Chemicals And Petrochemicals",
+    "2": "Department Of Higher Education",
+    "3": "Ministry Of Development Of North Eastern Region",
+    "4": "Ministry Of Social Justice And Empowerment",
+    "5": "Ministry Of Tribal Affairs",
+    "6": "Department Of Bio Technology",
+    "7": "Development Commissioner Handicrafts (M/o Textiles)",
+    "8": "Nai Roshni (M/o Minority Affairs",
+    "9": "SFURTI - MSME",
+    "10": "Legal Literacy Rights - Department Of Justice",
+    "11": "National Authority Chemical Weapons Convention, Cabinet Secretariat",
+    "12": "Atal Innovation Mission - NITI Aayog",
+    "13": "PM Suryaghar Yojna (M/o New And Renewable Energy)",
+    "14": "Ministry Of Information & Broadcasting",
+    "15": "Department Of Economic Affairs",
+    "16": "Jan Shikshan Sansthan - Ministry Of Skill Development",
+    "17": "Training Centres For Municipal Employees - Ministry Of Housing And Urban Affairs",
+    "18": "Ministry Of Mines",
+    "19": "Department Of Pharmaceuticals",
+    "20": "Department Of Empowerment Of Persons With Disabilities",
+    "21": "NPCBVI - MoHFW",
+    "22": "National Water Mission - Ministry Of Jal Shakti",
+    "23": "MPLADS - Ministry Of Statistics And Programme Implementation",
+    "24": "Ministry Of Ayurveda, Yoga And Naturopathy, Unani, Siddha And Homoeopathy (AYUSH)",
+    "25": "HSRT - Ministry Of Tourism'"
+  },
+  "footer": {
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "copyright": "Copyright Policy",
+    "linking": "Linking Policy",
+    "link": "Link to us",
+    "site": "Site Map",
+    "faq": "FAQs",
+    "copyrit": "Copyright",
+    "last_updated": "Last Updated On :",
+    "visitor_counter": "Visitor Counter :"
+  },
+
+  "about": {
+    "about_us": "About Us",
+    "breadcrumb": {
+      "home": "Home",
+      "about": "About us"
+    },
+    "heading": "About DARPAN",
+    "para": "NPO DARPAN Portal is a platform, wherein Non-Profit Organizations (NPOs), can register themselves to obtain a Unique Identity Number. This number is mandatory for all NPOs who are seeking grants from the Ministries/Departments of Government of India, All the States/UT. As per the Prevention of Money Laundering (Maintenance of Records) Amendment Rules, 2023, all Financial Institutes have been mandated to ensure NPO DARPAN Unique ID for NPOs for opening and operating accounts in any Bank. Similarly, DARPAN Unique ID is also required for registration/renewal of Foreign Contribution Regulation Act (FCRA), seeking tax exemptions under 80-G of Income Tax."
+  },
+  "search_ngo": {
+    "heading": "Search NPO",
+    "breadcrumb": {
+      "home": "Home",
+      "search": "Search NPO"
+    },
+    "register_state": "NPO Registered State",
+    "register_district": "NPO Registered District",
+    "sectors": "Sectors",
+    "npo_type": "NPO Type",
+    "search_name": "Search by NPO Name",
+    "enter_valid_name": "Enter a valid NPO Name",
+    "search_darpanid": "Search by DARPAN ID",
+    "enter_validid": "Enter a valid DARPAN ID",
+    "search_pan": "Search by NPO PAN Number",
+    "enter_valid_pan": "Enter a valid PAN number",
+    "search_btn": "Search",
+    "srno": "Sr. No.",
+    "name_npo": "Name of NPO",
+    "registration": "Registration No, District (State)",
+    "Address": "Address",
+    "table": {
+      "sr_no": "Sr. No.",
+      "name": "Name of NPO",
+      "regist": "Registration No, District (State)",
+      "address": "Address",
+      "sectors": "Sectors working in"
+    },
+    "captcha": "Captcha"
+  },
+  "blacklisted_npo": {
+    "heading": "Blacklisted NPO",
+    "breadcrumb": {
+      "home": "Home",
+      "blacklisted": "BlackListed NPO"
+    },
+    "register_state": "NPO Registered State",
+    "register_district": "NPO Registered District",
+    "sectors": "Sectors",
+    "npo_type": "NPO Type",
+    "search_name": "Search by NPO Name",
+    "enter_valid_name": "Enter a valid NPO Name",
+    "search_darpanid": "Search by DARPAN ID",
+    "enter_validid": "Enter a valid DARPAN ID",
+    "search_pan": "Search by NPO PAN Number",
+    "enter_valid_pan": "Enter a valid PAN number",
+    "search_btn": "Search",
+    "srno": "Sr. No.",
+    "name_npo": "Name of NPO",
+    "darpan_id": "DARPAN ID",
+    "by": "Blacklisted By",
+    "wef": "WEF",
+    "last_updated": "Last Updated On",
+    "total": "Total Blacklisted NPOs",
+    "captcha": "Captcha"
+  },
+  "contact_us": {
+    "heading": "Contact Us",
+    "breadcrumb": {
+      "home": "Home",
+      "contact": "Contact Us"
+    },
+    "helpdesk": "Helpdesk Centre",
+    "off_add": "Office Address",
+    "add": "Voluntary Action Cell Room No. 315A NITI Aayog, Sansad Marg (New Delhi-110001)",
+    "number": "Contact Number",
+    "operational": "(Will remain operational on all working days from 09:00 AM to 05:30 PM)",
+    "email": "Email ID",
+    "contact": {
+      "first_line": "If you have any queries or suggestions regarding this portal,",
+      "second_line": "please feel free to reach out to us at",
+      "third_line": "ngo[at]india[dot]gov[dot]in",
+      "fourth_line": "."
+    }
+  },
+  "terms": {
+    "heading": "Terms of Use",
+    "disclaimer": "Disclaimer",
+    "breadcrumb": {
+      "home": "Home",
+      "terms": "Terms of Use"
+    },
+    "p1_l1": "This Portal is designed, developed and hosted by",
+    "p1_a1": "National Informatics Centre",
+    "p1_l2": ", an initiative mooted by the Prime Minister Office and now owned by",
+    "p1_a2": "NITI Aayog",
+    "p1_l3": "Government of India.",
+    "p2": "The NPO Partnership System (NPO-PS) Portal (NPO - DARPAN) lists a number of voluntary organisations in India based on self declaration. This does not imply that organizations are endorsed or recommended by NITI Aayog/MeitY-NIC or by the concerned Ministries/ Departments/Governments body. NITI Aayog/MeitY-NIC does not guarantee that the information contained on the website is complete and correct.",
+    "p3": "Links to other websites that have been included on this Portal are provided for public convenience only. NITI Aayog/NIC is not responsible for the contents or reliability of linked websites and does not necessarily endorse the view expressed within them. We cannot guarantee the availability of such linked pages at all times.",
+    "p4": "These terms and conditions shall be governed by and construed in accordance with the Indian Laws. Any dispute arising under these terms and conditions shall be subject to the exclusive jurisdiction of the courts of India.",
+    "privacy_policy": "Privacy Policy",
+    "p5": "NPO Partnership System does not automatically capture any specific personal information from you (like name, phone number or e-mail address) that allows us to identify you individually.",
+    "p6": " If the NPO Partnership System Portal (NPO - DARPAN) requests you to provide personal information, you will be informed for the particular purposes for which the information is gathered and adequate security measures will be taken to protect your personal information.",
+    "p7": "The NPO Partnership System Portal (NPO - DARPAN) reserves the right to use any or all information submitted by VOs/NPOs for purposes such as data compilation, research and evaluation. Regulatory rules of Government of India would overrule options/choices made on this Web-Enabled Interface.",
+    "p8": "We do not sell or share any personally identifiable information volunteered on the NPO Partnership System to any third party (public/private). Any information provided to this Portal will be protected from loss, misuse, unauthorized, alteration, or destruction.",
+    "p9": " We gather certain information about the User, such as Internet protocol (IP) addresses, domain name, browser type, operating system, the date and time of the visit and the pages visited. We make no attempt to link these addresses with the identity of individuals visiting our site unless an attempt to damage the site has been detected.",
+    "linking_policy": "Linking Policy",
+    "links": "Links to external websites/portals",
+    "p10": "At many places in this Portal, you shall find links to other websites/portals. This links have been placed for your convenience. NITI Aayog/NIC is not responsible for the contents and reliability of the linked websites and does not necessarily endorse the views expressed in them. Mere presence of the link or its listing on this Portal should not be assumed as endorsement of any kinsd. We cannot guarantee that these links will work all the time and we have no control over availability of linked pages.",
+    "links_to_other": "Links to India Portal by other website",
+    "p11": " We do not object to you linking directly to the information that is hosted on this Portal and no prior permission is required for the same. However, we would like you to inform us about any links provided to this Portal so that you can be informed of any changes or updations therein. Also, we do not permit our pages to be loaded into frames on your site. The pages  belonging to this Portal must load into a newly opened browser window of  the User."
+  },
+  "privacy": {
+    "copyright_policy": "Copyright Policy",
+    "p1": "Material featured on this Portal may be reproduced free of charge after taking proper permission by sending a mail to us. However, the material has to be reproduced accurately and not to be used in a derogatory manner or in a misleading context. Wherever the material is being published or issued to others, the source must be prominently acknowledged. However, the permission to reproduce this material shall not extend to any material which is identified as being copyright of a third party. Authorisation to reproduce such material must be obtained from the NITI Aayog.",
+    "p2": " Links to other websites that have been included on this Portal areprovided for public convenience only. NITI Aayog/NIC is not responsible for the contents or reliability of linked websites and does not necessarily endorse the view expressed within them. We cannot guarantee the availability of such linked pages at all times.",
+    "p3": "These terms and conditions shall be governed by and construed in accordance with the Indian Laws. Any dispute arising under these terms and conditions shall be subject to the exclusive jurisdiction of the courts of India.",
+    "privacy_policy": "Privacy Policy",
+    "p4": "Adequate security measures have been employed to to protect your personal information like details of Aadhaar and PAN etc.",
+    "p5": "We do not sell or share any personally identifiable information available at NPO DARPAN website to any third party (public/private). We gather certain information about the User, such as Internet protocol (IP) addresses, domain name, browser type, operating system, the date and time of the visit and the pages visited. We make no attempt to link these addresses with the identity of individuals visiting our site unless an attempt to damage the site has been detected.",
+    "p6": "NITI Aayog has issued specific guidelines in respect of information furnished by NPOs/ VOs on NPO DARPAN Portal. In the NPO-DARPAN Portal there is a disclaimer which is reproduced as under:-",
+    "p7": "The NPO DARPAN Portal lists a number of VOs/ NPOs in India based on self-declaration. This does not imply that organizatiions are endorsed or recommended by NITI Aayog / DeitY-NIC or by the concerned Ministries/ Departments/ Government Bodies. NITI Aayog/ DeitY-NIC does not guarantee that the information contained on the website is complete and correct and shall not be liable whatsoever for any damages incurred as a result of its use.",
+    "hyper_policy": "Hyperlinking Policy",
+    "links_to_external": "Links to external websites/portals",
+    "p8": "Links to some of Official websites of Govt of India have been provided at home page of NPO DARPAN Portal. The links have been placed for convenience of visitors to find relevant content looking for specific information. NPO DARPAN is not responsible for contents and reliability of the linked websites and does not endorse the material and information so available. As such mere presence of links of these websites or its listing on this Portal should not be assumed as endorsement of any kind. We do not guarantee that these links shall always be available as we do not have control over availability of linked pages.",
+    "links_to_darpan": "Links to NPO DARPAN Website by other websites",
+    "p9": " No prior permission is needed to provide a link of NPO DARPAN portal from your website. However, we do not permit our pages to be loaded into frames on your website. The pages belonging to this website must be loaded into a newly opened browser window of the User."
+  },
+  "link": {
+    "p1": " We welcome and encourage you to place a link on your Web site to ngodarpan.gov.in - NPO DARPAN. The Portal provides a single window interface to the online scheme information open for grants, apply and track services against the available schemes to avail from Indian Government Ministries/Departments.",
+    "p2": "As per our linking Policy, no prior permission is required to link 'ngodarpan.gov.in' from your website. However, we would like you to inform us (using the 'Contact Us' option) about any links provided to this Portal so that you can be informed of any changes or updations therein. Also, we do not permit our pages to be loaded into frames on your site. The pages belonging to this Portal must load into a newly opened browser window of the User.",
+    "p3": "If you have any questions about linking to 'ngodarpan.gov.in', or desire more information or promotional materials on 'ngodarpan.gov.in' please use our 'Contact Us' Option.",
+    "p4": "Thank you for promoting https://ngodarpan.gov.in "
+  },
+  "sitemap": {
+    "home": "Home",
+    "sitemapl": "Sitemap",
+    "circulars": "Circulars",
+    "about_darpan": "About Darpan",
+    "guidelines": "Guidelines",
+    "npo_directory": "NPO Directory",
+    "grant_aid_portal": "Grant-in-aid Portals",
+    "blacklisted_npo": "BlackListed NPOs",
+    "link_to_us": "Link to Us",
+    "terms": "Terms of Use",
+    "faq": "FAQs",
+    "contact_us": "Contact Us",
+    "privacy_policy": "Privacy Policy",
+    "linking_policy": "Linking Policy",
+    "copyright_policy": "Copyright Policy"
+  },
+  "circulars": {
+    "heading": "Circulars",
+    "breadcrumb": {
+      "home": "Home",
+      "circular": "Circulars"
+    },
+    "title": "Title",
+    "date": "Date"
+  },
+  "faq": {
+    "heading": "FAQs",
+    "breadcrumb": {
+      "home": "Home",
+      "faq": "FAQs"
+    }
+  },
+  "guidelines": {
+    "heading": "Guidelines",
+    "breadcrumb": {
+      "home": "Home",
+      "guidelines": "Guidelines"
+    }
+  },
+  "policy": {
+    "home": "Home",
+    "linking_policy": "Linking Policy"
+  },
+  "link_to_us": {
+    "heading": "Link to Us",
+    "home": "Home",
+    "link": "Link to Us"
+  },
+  "search": "Search",
+  "reset": "Reset",
+  "screen_reader": {
+    "p1": " NPO-DARPAN, Government of India website enable people with visual impairments access the website using assistive technologies, such as screen readers. The information of the website is accessible with different screen readers.Various Screen Readers to choose from",
+    "heading": "Screen Reader Access",
+    "breadcrumb": {
+      "home": "Home",
+      "scrn": "Screen Reader Access"
+    },
+    "link": "This link will take you to an external web site : ",
+    "table": {
+      "scr_read": "Screen Reader",
+      "web": "Website",
+      "fr": "Free/Commercial"
+    }
+  },
+  "sectors": {
+    "38": { "name": "Aged/Elderly" },
+    "27": { "name": "Agriculture" },
+    "28": { "name": "Animal Husbandry, Dairying & Fisheries" },
+    "69": { "name": "Animal Welfare" },
+    "29": { "name": "Art & Culture" },
+    "30": { "name": "Biotechnology" },
+    "31": { "name": "Children" },
+    "32": { "name": "Civic Issues" },
+    "33": { "name": "Dalit Upliftment" },
+    "34": { "name": "Differently Abled" },
+    "35": { "name": "Disaster Management" },
+    "36": { "name": "Drinking Water" },
+    "37": { "name": "Education & Literacy" },
+    "39": { "name": "Environment & Forests" },
+    "40": { "name": "Food Processing" },
+    "41": { "name": "Health & Family Welfare" },
+    "42": { "name": "HIV/AIDS" },
+    "43": { "name": "Housing" },
+    "44": { "name": "Human Rights" },
+    "45": { "name": "Information & Communication Technology" },
+    "46": { "name": "Labour & Employment" },
+    "47": { "name": "Land Resources" },
+    "48": { "name": "Legal Awareness & Aid" },
+    "49": { "name": "Micro Finance (SHGs)" },
+    "50": { "name": "Micro Small & Medium Enterprises" },
+    "51": { "name": "Minority Issues" },
+    "52": { "name": "New & Renewable Energy" },
+    "53": { "name": "Nutrition" },
+    "54": { "name": "Panchayati Raj" },
+    "55": { "name": "Prisoner's Issues" },
+    "327": { "name": "Religious" },
+    "56": { "name": "Right to Information & Advocacy" },
+    "57": { "name": "Rural Development & Poverty Alleviation" },
+    "58": { "name": "Science & Technology" },
+    "59": { "name": "Scientific & Industrial Research" },
+    "68": { "name": "Skill Development" },
+    "60": { "name": "Sports" },
+    "61": { "name": "Tourism" },
+    "62": { "name": "Tribal Affairs" },
+    "63": { "name": "Urban Development & Poverty Alleviation" },
+    "64": { "name": "Vocational Training" },
+    "65": { "name": "Water Resources" },
+    "66": { "name": "Women's Development & Empowerment" },
+    "67": { "name": "Youth Affairs" }
+  },
+  "ngo_type": {
+    "1": { "value": "Section 8 Company" },
+    "12": { "value": "Society" },
+    "13": { "value": "Trust" }
+  }
+}
